@@ -124,7 +124,7 @@
       <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1662,1529" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1231,1704" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:Int32" Name="ProcessedInvoiceCount" />
       <Variable x:TypeArguments="x:String" Name="Total_AsText" />
@@ -589,6 +589,7 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
     </uga:SendEmailConnections>
-    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="722,166" sap2010:WorkflowViewState.IdRef="LogMessage_9" Message="[&quot;Commit message for Practice&quot;]" />
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="722,175" sap2010:WorkflowViewState.IdRef="LogMessage_9" Message="[&quot;Commit message for Practice&quot;]" />
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="722,166" sap2010:WorkflowViewState.IdRef="LogMessage_10" Message="[&quot;2nd Commit message for Practice&quot;]" />
   </Sequence>
 </Activity>
